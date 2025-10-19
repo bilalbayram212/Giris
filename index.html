@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Form Sayfası</title>
+</head>
+<body>
+
+<fieldset>
+  <legend>Sistemde gezin</legend>
+  <a href="bilgi.html">bilgiye git</a> |
+  <a href="index.html">Ana sayfaya git</a>
+</fieldset>
+
+<form action="uye.html" method="post">
+  <fieldset>
+    <legend>Kişisel Bilgiler</legend>
+    <input type="text" name="ad" placeholder="Adınız">
+    <input type="text" name="yas" placeholder="Yaşınız">
+  </fieldset>
+
+  <fieldset>
+    <legend>Kullanıcı Bilgiler</legend>
+    <input type="text" name="mail" placeholder="Mail adresiniz">
+    <input type="text" name="sifre" placeholder="Şifreniz">
+  </fieldset>
+
+  <fieldset>
+    <legend>İlgi Alanları</legend>
+    <input type="text" placeholder="Temel alan">
+    <input type="checkbox" name="hobi" value="kitap">Kitap okumak<br>
+    <input type="checkbox" name="hobi" value="sinema">Sinema
+    <input type="checkbox" name="hobi" value="tiyatro">Tiyatro
+  </fieldset>
+
+  <fieldset>
+    <legend>Sınıfınız</legend>
+    <input type="radio" name="sinif" value="9">9. sınıf
+    <input type="radio" name="sinif" value="10">10. sınıf
+    <input type="radio" name="sinif" value="11">11. sınıf
+    <input type="radio" name="sinif" value="12">12. sınıf
+  </fieldset>
+
+  <fieldset>
+    <legend>Talep edilen proje ödevi</legend>
+    <select>
+      <option>Gelişmiş internet programları</option>
+      <option>Web tasarım</option>
+      <option>Proje tasarım</option>
+    </select>
+  </fieldset>
+
+  <fieldset>
+    <legend>Sosyal Medya Kullanımı</legend>
+    <select multiple>
+      <option>Twitter</option>
+      <option>Instagram</option>
+      <option>Facebook</option>
+    </select>
+  </fieldset>
+
+  <fieldset>
+    <legend>Puanlama</legend>
+    <input type="range" max="100" value="30">
+    <meter min="0" max="100" value="50"></meter><br>
+    <meter min="0" max="100" value="89"></meter>
+  </fieldset>
+
+  <button type="submit" value="gonder">Gönder</button>
+  <button type="reset" value="reset">Temizle</button>
+</form>
+
+<hr>
+<h1>ÖNEMLİ NOT: Lütfen Formu eksiksiz doldurunuz.</h1>
+<hr>
+
+</body>
+</html>
